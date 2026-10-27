@@ -2520,5 +2520,18 @@
     "bio": "Director, AI & Data @ EY Consulting | 16x AWS Certified | AWS Golden Jacket | Databricks Champion | Helping enterprises modernize with Data, AI & Cloud | Public Speaker | Blogger | Runner",
     "linkedin": "surjeetsachdeva",
     "avatar": "/avatars/surjeetsachdeva.jpg"
+  },
+  {
+    "name": "Rafael Linhares Dias",
+    "github": "rafael-linhares",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Brasilia",
+    "country": "Brazil",
+    "date": "2026-08-07",
+    "bio": "Cloud Platform Architect | Technology Transformation | AWS Golden Jacket (14x Certified)",
+    "linkedin": "rafaelld",
+    "avatar": "/avatars/rafael-linhares.png"
   }
 ]
