@@ -2360,5 +2360,17 @@
 	"bio": "awstronaut | AWS Hero | Managing Director @ PwC ",
 	"linkedin": "toshal-khawale",
 	"avatar": "/avatars/toshal-khawale.png"
+  },
+  {
+    "name": "Vignesh N",
+    "github": "ajnaikka",
+    "certs": ["awstronaut"],
+    "city": "Coimbatore",
+    "country": "India",
+    "date": "2026-09-03",
+    "bio": "Infra to agents to inference. I build cloud systems at scale and ship AI on AWS. awstronaut, 12/12. Coimbatore.",
+    "twitter": "ajnaikkaV",
+    "linkedin": "vignesh2707",
+    "avatar": "/avatars/ajnaikka.jpg"
   }
 ]
