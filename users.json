@@ -2350,5 +2350,16 @@
 	"bio": "AWS Golden Jacket",
 	"linkedin": "gurdanet",
 	"avatar": "/avatars/GuillermoUrdaneta.png"
+  },
+  {
+	"name": "Toshal Khawale",
+	"github": "",
+	"certs": ["awstronaut"],
+	"city": "Pune",
+	"country": "India",
+	"date": "2026-11-29",
+	"bio": "AWS Golden Jacket",
+	"linkedin": "toshal-khawale",
+	"avatar": "/avatars/toshal-khawale.png"
   }
 ]
