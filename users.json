@@ -2344,31 +2344,34 @@
 	"name": "Guillermo Urdaneta",
 	"github": "gurdanet",
 	"certs": ["awstronaut"],
-	"city": "Bareilly",
-	"country": "India",
-	"date": "2026-07-20",
-	"bio": "Champion - AWS Authorized Instructor | MCT | Cloud Specialist | 12x AWS Certified | 2x Azure Certified | GCP Certified",
-	"linkedin": "talib-khan-3a1a61186",
-	"avatar": "/avatars/talibkhan.png"
-  },
- {
-  "name": "Ramesh Nori",
-  "github": "cloudbuckle-community",
-  "certs": ["awstronaut"],
-  "city": "Los Angeles",
-  "country": "USA",
-  "date": "2026-11-09",
-  "bio": "Executive Leadership | Enterprise Architect |  Angel Investor | Occasional Entrepreneur | 16x AWS Certified Professional Level SME | AWS Certified Golden Jacket | Agentic & Generative AI/ML Strategist | Thinker-doer",
-  "twitter": "cloudbuckle",
-  "linkedin": "rameshnori",
-  "website": "https://cloudbuckle.com",
-  "avatar": "/avatars/rameshnori.png"
-}	
 	"city": "Mckinney",
 	"country": "United States",
 	"date": "2026-11-11",
 	"bio": "AWS Golden Jacket",
 	"linkedin": "gurdanet",
 	"avatar": "/avatars/GuillermoUrdaneta.png"
+  },
+  {
+	"name": "Toshal Khawale",
+	"certs": ["awstronaut"],
+	"city": "Pune",
+	"country": "India",
+	"date": "2026-11-29",
+	"bio": "awstronaut | AWS Hero | Managing Director @ PwC ",
+	"linkedin": "toshal-khawale",
+	"avatar": "/avatars/toshal-khawale.png"
+  },
+  {
+	"name": "Ramesh Nori",
+    "github": "cloudbuckle-community",
+	"certs": ["awstronaut"],
+	"city": "Los Angeles",
+	"country": "USA",
+	"date": "2026-11-09",
+	"bio": "Executive Leadership | Enterprise Architect |  Angel Investor | Occasional Entrepreneur | 16x AWS Certified Professional Level SME | AWS Certified Golden Jacket | Agentic & Generative AI/ML Strategist | Thinker-doer",
+	"twitter": "cloudbuckle",
+	"linkedin": "rameshnori",
+	"website": "https://cloudbuckle.com",
+	 "avatar": "/avatars/rameshnori.png"
   }
 ]
