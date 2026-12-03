@@ -2373,5 +2373,15 @@
 	"linkedin": "rameshnori",
 	"website": "https://cloudbuckle.com",
 	"avatar": "/avatars/rameshnori.png"
-  }
+  },
+  {
+	"name": "Muhammad Awais Zahid",
+	"certs": ["awstronaut"],
+	"city": "Faisalabad",
+	"country": "Pakistan",
+	"date": "2026-11-30",
+	"bio": "DevOps Engineer | Cloud Architect | Cloud Native | Cloud Security | System Design | AI Infrastructure | Kubestronaut | AWS Authorized Instructor (AAI) | AWS Golden Jacket Holder | AWS(12x) · Azure(3x) · GCP(2x) ",
+	"linkedin": "awais684",
+	"avatar": "/avatars/awais684.jpeg"
+  }	
 ]
