@@ -100,7 +100,7 @@ Together, we’re showcasing the impact of AWS certifications and the strength o
 
 ---
 
-## 📢 Stay Connected with 250,000+ Cloud-Native Enthusiasts! 🎉
+## 📢 Stay Connected with 250,000+ Cloud Enthusiasts! 🎉
 
 Join over **250,000** passionate learners who:
 - ✅ Learn 𝐅𝐀𝐒𝐓𝐄𝐑 ⚡ 
