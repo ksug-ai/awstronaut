@@ -107,8 +107,7 @@ Join over **250,000** passionate learners who:
 - ✅ Certify 𝐒𝐌𝐀𝐑𝐓𝐄𝐑 💰 
 - ✅ Grow 𝐒𝐓𝐑𝐎𝐍𝐆𝐄𝐑 💪
 
-📌 Subscribe now → 🔥 [KSUG.AI Linktree](https://linktr.ee/ksug.ai)
-📌 Bookmark this → ❤️ [KSUG.AI](https://ksug.ai/save/?ref=github)
+📌 [Signin](https://ksug.ai/signin) to **Opt In** for news, updates → 🔥 [KSUG.AI](https://ksug.ai/signin)
 
 🔗 Stay plugged into the world’s most active Kubernetes + AI community.
 
