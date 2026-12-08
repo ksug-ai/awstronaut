@@ -2422,5 +2422,19 @@
     "twitter": "ajnaikkaV",
     "linkedin": "vignesh2707",
     "avatar": "/avatars/ajnaikka.jpg"
+  },
+  {
+    "name": "Valentine Ahiwe",
+    "github": "vahiwe",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Port Harcourt",
+    "country": "Nigeria",
+    "date": "2025-01-04",
+    "bio": "DevOps engineer, 7+ years running production on AWS | awstronaut, 15 AWS certifications | kubestronaut | AWS Certified Subject Matter Expert",
+    "linkedin": "vahiwe",
+    "avatar": "/avatars/vahiwe.jpg"
   }
 ]
