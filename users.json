@@ -2437,7 +2437,7 @@
     "linkedin": "vahiwe",
     "avatar": "/avatars/vahiwe.jpg"
   },
-  {
+  { 
     "name": "Gurumohan Mudragiri",
     "github": "gurumohan1986",
     "certs": [
@@ -2449,5 +2449,16 @@
     "bio": "AWS Golden Jacket Recipient | AWS Solutions Architect | Enterprise Cloud Architecture | Cloud Transformation & Engineering Leadership | DevOps | FinOps | 14x AWS Certified",
     "linkedin": "gurumohanmudragiri",
     "avatar": "/avatars/GurumohanMudragiri.jpg"
+  },
+  {
+    "name": "Surjeet Singh Sachdeva",
+    "github": "surjeetsachdeva",
+    "certs": ["awstronaut"],
+    "city": "Berlin",
+    "country": "Germany",
+    "date": "2025-01-20",
+    "bio": "Director, AI & Data @ EY Consulting | 16x AWS Certified | AWS Golden Jacket | Databricks Champion | Helping enterprises modernize with Data, AI & Cloud | Public Speaker | Blogger | Runner",
+    "linkedin": "surjeetsachdeva",
+    "avatar": "/avatars/surjeetsachdeva.jpg"
   }
 ]
