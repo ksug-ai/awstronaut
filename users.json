@@ -2436,5 +2436,15 @@
     "bio": "DevOps engineer, 7+ years running production on AWS | awstronaut, 15 AWS certifications | kubestronaut | AWS Certified Subject Matter Expert",
     "linkedin": "vahiwe",
     "avatar": "/avatars/vahiwe.jpg"
+  },
+  {
+    "name": "Surjeet Singh Sachdeva",
+    "github": "surjeetsachdeva",
+    "certs": ["awstronaut"],
+    "city": "Berlin",
+    "country": "Germany",
+    "date": "2025-01-20",
+    "bio": "Director, AI & Data @ EY Consulting | 16x AWS Certified | AWS Golden Jacket | Databricks Champion | Helping enterprises modernize with Data, AI & Cloud | Public Speaker | Blogger | Runner",
+    "linkedin": "surjeetsachdeva"
   }
 ]
