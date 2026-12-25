@@ -2437,6 +2437,19 @@
     "linkedin": "vahiwe",
     "avatar": "/avatars/vahiwe.jpg"
   },
+  { 
+    "name": "Gurumohan Mudragiri",
+    "github": "gurumohan1986",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "date": "2026-11-01",
+    "bio": "AWS Golden Jacket Recipient | AWS Solutions Architect | Enterprise Cloud Architecture | Cloud Transformation & Engineering Leadership | DevOps | FinOps | 14x AWS Certified",
+    "linkedin": "gurumohanmudragiri",
+    "avatar": "/avatars/GurumohanMudragiri.jpg"
+  },
   {
     "name": "Surjeet Singh Sachdeva",
     "github": "surjeetsachdeva",
