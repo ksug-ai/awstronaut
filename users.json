@@ -1,5 +1,22 @@
 [
-    {
+  {
+    "name": "Yujun Liang",
+    "github": "yujunliang",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Dallas",
+    "country": "USA",
+    "date": "2024-07-01",
+    "bio": "Certification King | kubestrong | awstronaut | kubestronaut | AWS Builder | Google GDE 2025 | Multi-Cloud",
+    "twitter": "yujunliang",
+    "linkedin": "yujunliang",
+    "website": "",
+    "avatar": "/avatars/yujunliang.png"
+  },
+  {
     "name": "Yongkang He",
     "github": "yongkanghe",
     "certs": [
@@ -9,16 +26,20 @@
     "city": "Melbourne",
     "country": "Australia",
     "date": "2024-07-01",
-    "bio": "Founder @K8SUG | Creator @kubestrong & @awstronaut | kubestronaut | Akamai Advocate | AWS Builder | Azure MVP | Google GDE | Alibaba MVP | Multi-Cloud | Community Reach | DevRel | 100K Social Reach",
+    "bio": "Founder @KSUG.AI | Creator @awstronaut, @kubestrong, x-kubestronaut | Google GDE | AWS Builder | Multi-Cloud | Community Reach | DevRel | 300K Social Reach",
     "twitter": "yongkanghe",
     "linkedin": "yongkanghe",
-    "website": "https://kubekon.com",
+    "website": "https://ksug.ai",
     "avatar": "/avatars/yongkanghe.png"
   },
   {
     "name": "Dennis John",
-    "certs": ["awstronaut", "kubestronaut"],
-    "city": "Caberra",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Canberra",
     "country": "Australia",
     "date": "2025-05-05",
     "linkedin": "dennisjohnkn",
@@ -26,7 +47,10 @@
   },
   {
     "name": "Leonid Kopylov",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Ashkelon",
     "country": "Israel",
     "date": "2025-05-05",
@@ -35,7 +59,11 @@
   },
   {
     "name": "Bangaly KABA, PhD",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
     "city": "Paris",
     "country": "France",
     "date": "2025-05-05",
@@ -44,7 +72,10 @@
   },
   {
     "name": "Sammy Cheung",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Austin",
     "country": "USA",
     "date": "2025-05-05",
@@ -53,7 +84,10 @@
   },
   {
     "name": "Stanislav Kolenkin",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Warsaw",
     "country": "Poland",
     "date": "2025-05-05",
@@ -62,7 +96,10 @@
   },
   {
     "name": "Bolivar David Llerena Fuenmayor",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Quito",
     "country": "Ecuador",
     "date": "2025-05-05",
@@ -71,7 +108,11 @@
   },
   {
     "name": "Shinji AIBARA",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "golden kubestrong",
+	  "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Fujisawa",
     "country": "Japan",
     "date": "2025-05-05",
@@ -80,7 +121,10 @@
   },
   {
     "name": "Junichi Miyagawa",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Tokyo",
     "country": "Japan",
     "date": "2025-05-05",
@@ -89,7 +133,10 @@
   },
   {
     "name": "Geoff Loh",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Auckland",
     "country": "New Zealand",
     "date": "2025-05-05",
@@ -98,7 +145,10 @@
   },
   {
     "name": "Jason Khoi",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Melbourne",
     "country": "Australia",
     "date": "2025-05-05",
@@ -107,7 +157,10 @@
   },
   {
     "name": "Ihor Matsapura",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Kyiv",
     "country": "Ukraine",
     "date": "2025-05-05",
@@ -116,7 +169,11 @@
   },
   {
     "name": "V-ris Jaijongrak",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
     "city": "Bangkok",
     "country": "Thailand",
     "date": "2025-05-05",
@@ -125,7 +182,11 @@
   },
   {
     "name": "Eric Schüler",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
     "city": "Nuremberg",
     "country": "Germany",
     "date": "2025-05-05",
@@ -134,7 +195,10 @@
   },
   {
     "name": "Yuriy Bezsonov",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Paderborn",
     "country": "Germany",
     "date": "2025-05-05",
@@ -143,7 +207,10 @@
   },
   {
     "name": "Dinesh Singh Bisht",
-    "certs": ["awstronaut", "kubestronaut"],
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
     "city": "Helsinki",
     "country": "Finland",
     "date": "2025-05-05",
@@ -152,7 +219,9 @@
   },
   {
     "name": "Piotr Pabis",
-    "certs": ["awstronaut"],
+    "certs": [
+      "awstronaut"
+    ],
     "city": "Berlin",
     "country": "Germany",
     "date": "2025-02-17",
@@ -164,7 +233,9 @@
   },
   {
     "name": "Sebastian Spal",
-    "certs": ["awstronaut"],
+    "certs": [
+      "awstronaut"
+    ],
     "city": "Wellington",
     "country": "USA",
     "date": "2025-05-11",
@@ -174,18 +245,31 @@
   },
   {
     "name": "Kiyomasa Miyamoto",
-    "certs": ["awstronaut"],
+    "certs": [
+      "awstronaut"
+    ],
     "city": "Tokyo",
     "country": "Japan",
     "date": "2025-05-11",
     "linkedin": "duelist2020jp-a03b55227",
-    "avatar": "/avatars/kiyomasamiyaoto.jpg",
+    "avatar": "/avatars/kiyomasamiyamoto.jpg",
     "bio": "15x AWS Certified and Community Builder :: Follow me on LinkedIn to know more 😄"
+  },
+  {
+    "name": "Preyash Vrat",
+    "github": "preyashvr",
+    "certs": ["awstronaut"],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2024-08-24",
+    "bio": "Google Cloud Practice Director in Wipro || AWS Golden Jacket 🧥🥇 12x AWS Certified | AWS Golden Jacket Achiever | 13 GCP Certified | 6 Azure Certified | YouTuber | Speaker | Mentor | Microsoft Certified Trainer ",
+    "linkedin": "preyash-vrat-b1328323",
+    "avatar": "/avatars/PreyashGoldenJacket.jpg"
   },
   {
     "name": "Vishnu Rachapudi",
     "github": "aquavis12",
-    "certs": "awstronaut",
+    "certs": ["awstronaut]",
     "city": "Markapur",
     "country": "India",
     "date": "2025-03-05",
@@ -193,5 +277,2186 @@
     "linkedin": "vishnu-rachapudi-28956920b",
     "website": "https://vishnurachapudi.com/",
     "avatar": "/avatars/Vishnu.png"
+  },
+  {
+    "name": "Gustavo Alejandro Romero Sanchez",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "La Paz",
+    "country": "Bolivia",
+    "date": "2025-05-12",
+    "linkedin": "gustavo-alejandro-romero",
+    "avatar": "/avatars/GustavoRomero.png",
+    "github": "gustavo-romero",
+    "bio": "AWS Community Builder | DevOps/Cloud Architect | 12x AWS | 5x Microsoft Azure | 2x GCP :: Let's connect on LinkedIn!"
+  },
+  {
+    "name": "Prabhakaran Ravichandran",
+    "github": "pbkn",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Chennai",
+    "country": "India",
+    "date": "2025-01-08",
+    "bio": "Senior Application Engineer @ Amazon | 12x AWS Certified (AWStronaut) | Official AWS SME & Community Builder | Driving Innovation & Mentoring Talent",
+    "linkedin": "pbkn",
+    "website": "https://whysurfswim.com/",
+    "avatar": "/avatars/Prabhakaran_Ravichandran.jpg"
+  },
+  {
+    "name": "Cristian Cortez",
+    "github": "cortezcristian",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Dublin",
+    "country": "Ireland",
+    "date": "2025-01-18",
+    "bio": "12x AWS | 4x K8S | 1x GCP | 1x Azure | IBMer | ex AWS | SME",
+    "twitter": "cortezcristian",
+    "linkedin": "cortezcristian",
+    "website": "https://cortezcristian.com/",
+    "avatar": "/avatars/cortezcristian.png"
+  },
+  {
+    "name": "Vineethkumar Marpadge",
+    "github": "vmarpadge",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Hyderabad",
+    "country": "India",
+    "date": "2025-03-21",
+    "bio": "Cloud Support Engineer 2 at AWS | CodeSuite & Elastic Beanstalk SME🏅| 12 x AWS Certified🧥",
+    "twitter": "vmarpadge",
+    "linkedin": "vmarpadge",
+    "avatar": "/avatars/vineethkumarmarpadge.png"
+  },
+  {
+    "name": "Bojan Sovilj",
+    "github": "bojansovilj",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Belgrade",
+    "country": "Serbia",
+    "date": "2024-10-25",
+    "bio": "CEO Cloudwalker",
+    "twitter": "extraequal",
+    "linkedin": "bojansovilj",
+    "website": "",
+    "avatar": "/avatars/bojansovilj.jpg"
+  },
+  {
+    "name": "Daniel Gaina",
+    "github": "tz0py",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "date": "2024-08-01",
+    "bio": "12 X AWS Certified | AWS Golden Jacket | Senior Cloud Engineer | AWS Community Builder",
+    "linkedin": "danielgaina",
+    "website": "",
+    "avatar": "/avatars/DanielGaina.jpg"
+  },
+  {
+    "name": "Thilina Munasinghe",
+    "github": "thilinamgit",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Singapore",
+    "country": "Singapore",
+    "date": "2025-01-18",
+    "bio": "Lead CloudOps Engineer | 🧑‍🚀 AWStronaut (13x AWS) | AWS Golden Jacket holder 🧥 | SME",
+    "linkedin": "thilina-munasinghe",
+    "avatar": "/avatars/thilinamunasinghe.png"
+  },
+  {
+    "name": "Allen R. Chan",
+    "github": "allenrchan",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Sunnyvale",
+    "country": "USA",
+    "date": "2025-05-17",
+    "bio": "Head of DevOps and Engineering Management | Kubestronaut+AWStronaut | 3x Founder | 10x Azure | 5x PMI | 4x ISACA | 3x IAPP",
+    "linkedin": "allenchan",
+    "website": "https://aidr.dev",
+    "avatar": "/avatars/allen-r-chan.png"
+  },
+  {
+    "name": "Shaoyi Li",
+    "github": "szl0144",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Jacksonville",
+    "country": "USA",
+    "date": "2025-05-19",
+    "bio": "Lead Cloud Engineer | AWS Hero | 85x AWS Badges | AWS UG China Leader | 145K+ followers",
+    "linkedin": "shaoyi-li-cloud",
+    "website": "https://aws.amazon.com/developer/community/heroes/shaoyi-li/?did=dh_card&trk=dh_card",
+    "avatar": "/avatars/shaoyi-li.png"
+  },
+  {
+    "name": "Jasbir Singh",
+    "github": "jasbir84",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Eindhoven",
+    "country": "Netherlands",
+    "date": "2025-05-21",
+    "bio": "Staff Consulting Architect @ Rackspace Technology | 12x AWS Certified (AWStronaut) | 14x GCP Certified| 13x Azure Certified| Redefining Cloud Possibilities, Leading With Google Cloud",
+    "linkedin": "jasbir84",
+    "website": "https://www.linkedin.com/in/jasbir84/",
+    "avatar": "/avatars/Jasbir.jpg"
+  },
+  {
+    "name": "Oguzhan Hiziroglu",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Istanbul",
+    "country": "Türkiye",
+    "date": "2023-09-08",
+    "linkedin": "oguzhanselcukhiziroglu",
+    "avatar": "/avatars/oguzhanselcukhiziroglu.png",
+    "bio": "AWS Ambassador | Turkey's #1 AWS Golden Jacket (15 X AWS) | AWS AAI Community Difference Maker | Champion AWS Authorized Instructor (AAI) | AWS Community Builder"
+  },
+  {
+    "name": "Colin Barker",
+    "github": "mystcb",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Billingshurst",
+    "country": "United Kingdom",
+    "date": "2025-01-25",
+    "bio": "Head of AWS | AWS Lead Certification SME | AWS Ambassador | AWS Community Builder | Chair of Tokonatsu",
+    "linkedin": "colinbarker",
+    "website": "https://colinbarker.me.uk",
+    "avatar": "/avatars/colinbarker.jpg"
+  },
+  {
+    "name": "Nizar Ajroud",
+    "github": "nizarajroud",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Montreal",
+    "country": "Canada",
+    "date": "2025-05-16",
+    "linkedin": "nizarajroud",
+    "avatar": "/avatars/nizarajroud.jpg",
+    "bio": "12x AWS Certified :: Follow me on LinkedIn to know more 😄"
+  },
+  {
+    "name": "Jenn Bergstrom",
+    "github": "jennbergs",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Denver",
+    "country": "USA",
+    "date": "2025-05-22",
+    "bio": "VP, Cloud and Data Solutions @ Parsons | AWS Ambassador | AWS Community Builder | AWStronaut (12x AWS) | 3x Azure | 3x GCP | 3X OCI | PMP | Chaos Engineer | Purple Unicorn",
+    "linkedin": "jenn-bergstrom",
+    "avatar": "/avatars/jenn-bergstrom.jpg"
+  },
+  {
+    "name": "Marko Sluga",
+    "github": "markosluga",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Toronto",
+    "country": "Canada",
+    "date": "2025-01-16",
+    "bio": "Learn cloud ☁️ and make it rain! 🤑",
+    "linkedin": "markosluga",
+    "website": "https://markocloud.com",
+    "avatar": "/avatars/marko-orange2.png"
+  },
+  {
+    "name": "José E. Vera",
+    "github": "jose-emilio",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Madrid",
+    "country": "Spain",
+    "date": "2025-04-16",
+    "bio": "Champion AWS Authorized Instructor | AWS Community Builder",
+    "linkedin": "joseemiliovera",
+    "avatar": "/avatars/JoseEmilioVera.png"
+  },
+  {
+    "name": "Nishith Shah",
+    "github": "nishithshah1990-hash",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "New York",
+    "country": "USA",
+    "date": "2025-01-13",
+    "bio": "DevOps/Delivery Lead Manager @ Accenture, ISC2 | 14x AWS | 2x Azure | 2x ServiceNow | 2x Salesforce AI | Databricks GenAI Certified | GCP Certified | Terraform Certified | 6x Databricks Accredited",
+    "linkedin": "nishithshah90",
+    "website": "",
+    "avatar": "/avatars/Nishith.jpg"
+  },
+  {
+    "name": "John Hite",
+    "github": "john916",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Folsom",
+    "country": "USA",
+    "date": "2025-05-09",
+    "bio": "AWS Golden Jacket",
+    "linkedin": "john-hite-mscsia-cissp-pmp-ceh-enp-026239208",
+    "website": "",
+    "avatar": "/avatars/JohnHite.jpg"
+  },
+  {
+    "name": "Jaswinder Singh Bhui",
+    "github": "jaswinderbhui",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Dallas",
+    "country": "USA",
+    "date": "2025-05-02",
+    "bio": "Senior Delivery Executive | Digital Transformation & Cloud Migration Specialist | Technology Sales Leader | AI, ML & Gen AI Innovator | Multi-Certified Professional",
+    "linkedin": "jaswinderbhui",
+    "website": "",
+    "avatar": "/avatars/JaswinderPic2025.jpg"
+  },
+  {
+    "name": "Jin Ming Cheong",
+    "github": "jmcheong85",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Kuala Lumpur",
+    "country": "Malaysia",
+    "date": "2025-02-11",
+    "bio": "AWS Golden Jacket",
+    "linkedin": "cheong-jin-ming",
+    "website": "",
+    "avatar": "/avatars/jin.jpg"
+  },
+  {
+    "name": "Ravi Nandru",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Boston",
+    "country": "USA",
+    "date": "2025-05-05",
+    "linkedin": "ravinandru",
+    "avatar": "/avatars/Ravi.jpg"
+  },
+  {
+    "name": "Mohamed BENALI",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Antibes",
+    "country": "France",
+    "bio": "Cloud & Devops Engineer | AWS Solution Architect (AWS Golden Jacket)",
+    "date": "2025-04-29",
+    "linkedin": "mohamed-benali-ba70426a",
+    "avatar": "/avatars/MohamedBenali.jpg"
+  },
+  {
+    "name": "Ernesto Larios",
+    "github": "ernestol0817",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Denver",
+    "country": "USA",
+    "date": "2025-01-22",
+    "bio": "AI Ambassador & Principal Architect - Bridging Builders and Boardrooms",
+    "linkedin": "ernestolarios",
+    "website": "",
+    "avatar": "/avatars/ernestolarios.jpg"
+  },
+  {
+    "name": "Pragesh Trivedi",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Abu Dhabi",
+    "country": "United Arab Emirates",
+    "date": "2025-05-17",
+    "linkedin": "prageshtrivedi",
+    "avatar": "/avatars/tpragesh.png"
+  },
+  {
+    "name": "Kimi Huang",
+    "github": "shiningmosquito",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Kaohsiung",
+    "country": "Taiwan",
+    "date": "2024-06-17",
+    "linkedin": "yu-lin-huang-b2096a87",
+    "avatar": "/avatars/kimihuang.png"
+  },
+  {
+    "name": "Adeyemi Alatishe",
+    "github": "archyemi",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Peterborough",
+    "country": "United Kingdom",
+    "date": "2024-10-28",
+    "bio": "Senior Manager, Technology Services @ Wipro | AWStronaut (12x AWS) | AWS SME | 2x Azure | 3x GCP | Quantic CTO",
+    "linkedin": "adeyemi-alatishe",
+    "avatar": "/avatars/adeyemi-alatishe.jpeg"
+  },
+  {
+    "name": "Mai Nishitani",
+    "github": "electrokat",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Brisbane",
+    "country": "Australia",
+    "date": "2025-06-02",
+    "linkedin": "mai-nishitani",
+    "avatar": "/avatars/mainishitani.png"
+  },
+  {
+    "name": "Harry Mylonas",
+    "github": "hmylonas",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Athens",
+    "country": "Greece",
+    "date": "2025-01-13",
+    "bio": "AWS SME | Cloud & Big Data Strategist | Driving TCO Optimisation & Mission-Critical Innovation | Architect of the AVSI - IARMF Framework",
+    "twitter": "h_mylonas",
+    "linkedin": "hmylonas",
+    "website": "https://www.linkedin.com/newsletters/7291574782074970114/",
+    "avatar": "/avatars/harry_mylonas.png"
+  },
+  {
+    "name": "Ankit Haseeja",
+    "github": "Ankit-Haseeja",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bareilly",
+    "country": "India",
+    "date": "2024-06-14",
+    "bio": "Cloud Engineer at AWS",
+    "linkedin": "ankithaseeja",
+    "avatar": "/avatars/ankithaseeja.png"
+  },
+  {
+    "name": "Yevhen Skyba",
+    "certs": [
+      "kubestrong",
+      "awstronaut"
+    ],
+    "city": "Kharkiv",
+    "country": "Ukraine",
+    "date": "2025-06-27",
+    "linkedin": "yevhen-skyba",
+    "avatar": "/avatars/yevhenskyba.jpg"
+  },
+  {
+    "name": "Maxim Filipovich",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Warsaw",
+    "country": "Poland",
+    "date": "2025-06-27",
+    "linkedin": "maxim-filipovich-61771223",
+    "avatar": "/avatars/maximfilip.png"
+  },
+  {
+    "name": "Zwivhuya Lucky Khoza",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Pretoria",
+    "country": "South Africa",
+    "date": "2025-06-04",
+    "linkedin": "zwivhuya-khoza-733982101",
+    "avatar": "/avatars/zwivhuya.jpeg"
+  },
+  {
+    "name": "Sai Vivek Potnuru",
+    "github": "saivivekpotnuru",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Hyderabad",
+    "country": "India",
+    "date": "2025-06-19",
+    "bio": "Operations Engineer at AWS",
+    "avatar": "/avatars/SaivivekPotnuru.png",
+    "linkedin": "saivivekpotnuru"
+  },
+  {
+    "name": "Adit Modi",
+    "github": "AditModi",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2025-01-13",
+    "bio": "Solution Architect at Lauren",
+    "avatar": "/avatars/AditModi.jpg",
+    "linkedin": "adit-n-modi"
+  },
+  {
+    "name": "Mankwong Chi",
+    "github": "mankwongchi",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Tokyo",
+    "country": "Japan",
+    "date": "2025-07-08",
+    "avatar": "/avatars/mankwongchi.jpg",
+    "linkedin": "mankwongchi"
+  },
+  {
+    "name": "Luis Miguel Bastante Quijano",
+    "github": "lumibasqui",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Albacete",
+    "country": "Spain",
+    "date": "2025-06-30",
+    "bio": "AWS Cloud CoE Architect & CCA Lead at Capgemini",
+    "linkedin": "luis-miguel-bastante-quijano",
+    "avatar": "/avatars/LuismiBastante.png"
+  },
+  {
+    "name": "Will Laws",
+    "github": "jeeshofone",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Sydney",
+    "country": "Australia",
+    "date": "2025-04-01",
+    "bio": "Senior Solutions Architect @AWS | 12 AWS Certs in 12 weeks | re:Invent Speaker | Startup Co-founder",
+    "linkedin": "lwsw",
+    "website": "https://www.123cloud.st",
+    "avatar": "/avatars/willlaws.png"
+  },
+  {
+    "name": "Angelo Mao",
+    "github": "angelomao",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Hong Kong Island",
+    "country": "Hong Kong SAR",
+    "date": "2025-07-13",
+    "bio": "Infra Architect @ WKCDA | AWS Community Builder (Containers) | 13X AWS | 10X Azure | 8X GCP | 2X Splunk | CKA | Terraform",
+    "linkedin": "angelo-m-6b4a1951",
+    "avatar": "/avatars/angelomao.png"
+  },
+  {
+    "name": "Sviatoslav Hryb",
+    "github": "hrybs",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "New York",
+    "country": "USA",
+    "date": "2024-11-03",
+    "bio": "Software Engineer | Secure Development World Cup 2024 Winner | AWS Golden Jacket | 12X AWS Certified | 3X Oracle Java PRO Certified | VMware Spring PRO Certified",
+    "linkedin": "svhryb",
+    "avatar": "/avatars/sviatoslav_hryb.jpg"
+  },
+  {
+    "name": "Serhii Kaidalov",
+    "github": "wiseelf",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Kamianets-Podilskyi",
+    "country": "Ukraine",
+    "date": "2025-07-13",
+    "linkedin": "serhii-kaidalov",
+    "website": "https://kaidalov.com",
+    "avatar": "/avatars/SerhiiKaidalov.jpg"
+  },
+  {
+    "name": "Alceu Conerado Neto",
+    "github": "alceuconerado",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Curitiba",
+    "country": "Brazil",
+    "date": "2025-07-14",
+    "bio": "COO (Chief Operating Officer) | AWS Solutions Architect na DATI | 12x AWS Certified | AWS User Group Leader | AWS Architect",
+    "linkedin": "alceu-conerado-neto-0b4b6334",
+    "avatar": "/avatars/alceuconerado.jpg"
+  },
+  {
+    "name": "Ashutosh Upadhyay",
+    "github": "aupadh12",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Antwerp",
+    "country": "Belgium",
+    "date": "2025-07-09",
+    "avatar": "/avatars/Ashutosh_Upadhyay.jpeg",
+    "linkedin": "ashutosh2206"
+  },
+  {
+    "name": "Jesus Alcoba Castillo",
+    "github": "jdalcoba",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Sevilla",
+    "country": "Spain",
+    "date": "2025-07-30",
+    "bio": "Software Engineer Lead at Capgemini",
+    "linkedin": "jesus-alcoba-castillo",
+    "avatar": "/avatars/JesusAlcoba.png"
+  },
+  {
+    "name": "Boris Bradić",
+    "github": "borisbradic",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Kiseljak",
+    "country": "Bosnia and Herzegovina",
+    "date": "2025-08-16",
+    "bio": "DevOps Engineer focused on Kubernetes, containers, networking, and security. A continuous learner who likes to share knowledge and help others in the learning process. Member of the AWS Community Builders program in Containers category",
+    "twitter": "boris_bradic",
+    "linkedin": "borisbradic",
+    "avatar": "/avatars/borisbradic.jpg"
+  },
+  {
+    "name": "Makendran G",
+    "github": "MakendranG",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Pondicherry",
+    "country": "India",
+    "date": "2025-01-08",
+    "bio": "AWS Community Star | Multi Cloud Certified | 12x AWS | 18x Azure | 4x GCP | 1x IBM | 1x OCI | MCSA | Blogger | Youtuber | Cloud Support Eng II (DMI)",
+    "twitter": "MakendranG",
+    "linkedin": "makendran",
+    "website": "https://bio.link/makendran",
+    "avatar": "/avatars/Makendran.png"
+  },
+  {
+    "name": "Phyllis Tarisai Madaba",
+    "github": "kyptonian",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "date": "2025-09-08",
+    "bio": "AWS Community Builder | Multi Cloud Certified | 13x AWS | DevSecOps Engineer | Amazon Q Champion | AWS User Group Leader",
+    "linkedin": "phyllis-madaba-15a8945a",
+    "avatar": "/avatars/phyllism.png"
+  },
+  {
+    "name": "Vadim Sorokin",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Minsk",
+    "country": "Belarus",
+    "date": "2025-09-11",
+    "bio": "Solutions Architect | 14x AWS certified",
+    "linkedin": "vadim-sorokin-b34772153",
+    "avatar": "/avatars/vadimsorokin.png"
+  },
+  {
+    "name": "Samsul Adam M",
+    "github": "samsulcloud",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bayan Lepas, Penang",
+    "country": "Malaysia",
+    "date": "2025-01-14",
+    "bio": "AWStronaut | AWS Community Builder | Malaysia's 2nd Golden Jacket Recipient | Multi Cloud Certified | 12x AWS | 1x Azure | 1x GCP | 1x Aviatrix | 1x GitHub | VMWare VCP | Blogger | Mentor | Multi Cloud Architect",
+    "linkedin": "samsuladam",
+    "avatar": "/avatars/samsulcloud.png"
+  },
+  {
+    "name": "Ana Pedra",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Zurich",
+    "country": "Switzerland",
+    "date": "2025-08-26",
+    "bio": "Golden Kubestronaut | Golden kubestrong | Awstronaut | 13x AWS | 12x Azure | 7x GCP",
+    "linkedin": "anapedra",
+    "avatar": "/avatars/anapedra.jpeg"
+  },
+  {
+    "name": "Dmytro Sirant",
+    "github": "sirantd",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Gold Coast",
+    "country": "Australia",
+    "date": "2024-10-16",
+    "bio": "AWS Community Builder | 15x AWS Certified | AWS UG Gold Coast Leader",
+    "linkedin": "dmytro-sirant",
+    "website": "https://sirantd.com",
+    "avatar": "/avatars/DmytroSirant.jpeg"
+  },
+  {
+    "name": "Martin Nanchev",
+    "github": "nanchmar-flutterint",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Sofia",
+    "country": "Bulgaria",
+    "date": "2024-07-01",
+    "bio": "ⒶⓌⓈ Cloud Consultant | 13 x AWS Certified | AWS Community Builder | AWS SME | AWS Authorized Instructor Alumni",
+    "linkedin": "martin-nanchev-97063166",
+    "avatar": "/avatars/martinnanchev.jpeg"
+  },
+  {
+    "name": "Chibuike Nwachukwu",
+    "github": "chyke007",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Lagos",
+    "country": "Nigeria",
+    "date": "2024-11-29",
+    "bio": "AWS Community Builder | 13x AWS | Software Engineer | Technical Writer",
+    "linkedin": "chibuikenwachukwu",
+    "avatar": "/avatars/chibuike.jpg"
+  },
+  {
+    "name": "Amar Begluk",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Sarajevo",
+    "country": "Bosnia and Herzegovina",
+    "date": "2025-09-01",
+    "bio": "12x AWS Certified consultant bridging technology and business. I design cost-aware, resilient AWS architectures, aligning engineering with revenue, margins, and CX to cut spend, increase reliability, and accelerate delivery.",
+    "linkedin": "amar-begluk",
+    "avatar": "/avatars/Amar-Begluk.jpg"
+  },
+  {
+    "name": "Justin Wheeler",
+    "github": "wheeleruniverse",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Grand Rapids",
+    "country": "USA",
+    "date": "2025-09-15",
+    "bio": "AWS Community Builder and Senior Software Developer at Bravo LT",
+    "linkedin": "wheeleruniverse",
+    "website": "https://wheeleruniverse.com/",
+    "twitter": "wheeleruniverse",
+    "avatar": "/avatars/justinwheeler.png"
+  },
+  {
+    "name": "Ivan Kopas",
+    "github": "ikopas",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Alexandria",
+    "country": "USA",
+    "date": "2025-09-27",
+    "bio": "AI/ML Specialist | Sr. Technical Instructor @AWS | re:Invent Speaker",
+    "linkedin": "ikopas",
+    "avatar": "/avatars/IvanKopas.png"
+  },
+  {
+    "name": "Stéphane Noutsa",
+    "github": "stephanenoutsa",
+    "certs": [
+      "awstronaut",
+      "CKA",
+      "CKAD"
+    ],
+    "city": "Douala",
+    "country": "Cameroon",
+    "date": "2025-09-20",
+    "bio": "AWS Community Builder | 12x AWS Certified | Senior Devops Engineer | Cloud Solutions Architect",
+    "linkedin": "stephane-noutsa",
+    "avatar": "/avatars/stephane-noutsa.png"
+  },
+  {
+    "name": "Fernando Carrillo",
+    "github": "fernandocarrillo",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Lima",
+    "country": "Peru",
+    "date": "2025-09-27",
+    "bio": "Technical Trainer at Amazon Web Services | Trainer Cloud Security Alliance at LATAM",
+    "linkedin": "fcarrillo1",
+    "avatar": "/avatars/fernandocarrillo.png"
+  },
+  {
+    "name": "Clayton Russell",
+    "github": "claytonrussell",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Brisbane",
+    "country": "Australia",
+    "date": "2024-11-08",
+    "bio": "Principal Systems Engineer | 13x AWS Certifications | AWS, Linux, DevOps, SRE",
+    "linkedin": "claytonrussell",
+    "website": "https://skillsprofile.skillbuilder.aws/user/claytonrussell/certification-badges",
+    "avatar": "/avatars/claytonrussell.png"
+  },
+  {
+    "name": "Cristhian Becerra",
+    "github": "cbecerrae",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Lima",
+    "country": "Peru",
+    "date": "2025-08-09",
+    "bio": "Cloud DevOps Engineer | AWS Golden Jacket | AWS Certified x13 | Solutions Architect | Industrial and Systems Engineer",
+    "linkedin": "cristhian-becerra",
+    "website": "https://www.credly.com/users/cristhian-becerra",
+    "avatar": "/avatars/cbecerrae.jpeg"
+  },
+  {
+    "name": "Kelvin Igbineweka",
+    "github": "buildwithbrainyl",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Toronto",
+    "country": "Canada",
+    "date": "2025-08-03",
+    "bio": "Senior DevOps Engineer | 12X AWS Certified | Specialist in Scalable Infrastructure and Automation",
+    "linkedin": "brainyl",
+    "website": "https://www.brainyl.cloud/",
+    "avatar": "/avatars/kelvin_igbineweka.png"
+  },
+  {
+    "name": "Alan Blockley",
+    "github": "alanblockley",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Brisbane",
+    "country": "Australia",
+    "date": "2023-12-13",
+    "bio": "AWS Evangelist & Tech Nut! | Solution Architect at Thoughtworks | AWS Ambassador | AWS Community Builder | AWS Certification SME (Associate) | re:Invent Speaker | AWS Community Day Australia 2025 Coordinator",
+    "linkedin": "alan-blockley",
+    "website": "https://alan.dbla.tech",
+    "avatar": "/avatars/alanblockley.jpg"
+  },
+  {
+    "name": "Ram Dubey",
+    "github": "Ram1814",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Indore",
+    "country": "India",
+    "date": "2025-09-21",
+    "bio": "Solutions Architect at ScaleCapacity | Earned Golden Jacket at 22 (Age) - Being one of the youngest to achieve it|",
+    "linkedin": "ramdubey14",
+    "avatar": "/avatars/ram.jpg"
+  },
+  {
+    "name": "Duc Anh Luu",
+    "github": "ducanhmit",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Hanoi",
+    "country": "Vietnam",
+    "date": "2025-10-12",
+    "bio": "Solutions Architect | CISSP | PMP | 12x AWS Certified | Kubestronaut | Passionate about Cloud Security & Architecture",
+    "linkedin": "duc-anh-luu",
+    "website": "https://www.credly.com/users/anh-luu-duc/",
+    "avatar": "/avatars/ducanhluu.jpg"
+  },
+  {
+    "name": "Parfait ONDOBO",
+    "github": "ONDOBSON",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Paris",
+    "country": "France",
+    "date": "2025-08-14",
+    "bio": "Onepoint AWS Community | Engie AWS Expert Community | awstronaut",
+    "linkedin": "parfait-ondobo-888b5022",
+    "avatar": "/avatars/ONDOBO.png"
+  },
+  {
+    "name": "Phillip Prudencio",
+    "github": "phillipprudencio",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Belo Horizonte",
+    "country": "Brazil",
+    "date": "2025-06-15",
+    "bio": "awstronaut | AWS Builder | AWS Golden Jacket | Multi-Cloud | philtecnologia",
+    "twitter": "E_phillip",
+    "linkedin": "phillip-prudencio",
+    "website": "",
+    "avatar": "/avatars/phillipprudencio.jpeg"
+  },
+  {
+    "name": "Mehmet Fatih YAR",
+    "github": "Fatalrhym",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Kayseri",
+    "country": "Türkiye",
+    "date": "2025-10-16",
+    "bio": "AWS Golden Jacket | Champion AWS Authorized Instructor(AAI) | Cloud Platform Engineer | First-Ever AAI Community Difference Maker | awstronaut",
+    "linkedin": "mehmetfatihyar",
+    "avatar": "/avatars/mehmetfatihyar.jpg"
+  },
+  {
+    "name": "Chaoran Wang",
+    "github": "chaoran-dev",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Mckinney",
+    "country": "USA",
+    "date": "2025-10-17",
+    "bio": "AI Security @ JPMC | AWS Community Builder | ex-AWS",
+    "linkedin": "chaoran-wang-super",
+    "avatar": "/avatars/chaoran-dev.jpeg"
+  },
+  {
+    "name": "Taha Dekmak",
+    "github": "taha-digico",
+    "certs": [
+      "awstronaut",
+      "CKA",
+      "CKAD",
+      "CKS"
+    ],
+    "city": "Beirut",
+    "country": "Lebanon",
+    "date": "2025-10-26",
+    "bio": "Senior Solutions Architect specializing in cloud security architecture, containers and Kubernetes, enabling organizations to build secure & scalable cloud-native systems",
+    "linkedin": "taha-dekmak",
+    "avatar": "/avatars/tahadekmak.jpg"
+  },
+  {
+    "name": "Santhosh NC",
+    "github": "SanthoshNC",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut",
+      "githubstronaut",
+      "gcpstronaut"
+    ],
+    "city": "Erode, Tamil Nadu",
+    "country": "India",
+    "date": "2025-10-22",
+    "bio": "Lead DevSecOps Engineer | Multi-Cloud(Azure,AWS,GCP,OCI) & MLOps Technologist | Building secure, scalable systems & inspiring learners to grow through real-world impact",
+    "twitter": "santhoshnc",
+    "linkedin": "santhoshnc",
+    "website": "https://www.santhoshnc.me",
+    "avatar": "/avatars/santhoshnc.png"
+  },
+  {
+    "name": "Jerome Bautista",
+    "github": "jeromebautista1985",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Marilao",
+    "country": "Philippines",
+    "date": "2025-11-02",
+    "bio": "AWS Support & Operations Engineer",
+    "linkedin": "jerome-bautista-b017aa108",
+    "avatar": "/avatars/jeromebautista1985.jpg"
+  },
+  {
+    "name": "Donald Lyimo",
+    "github": "donald05719",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Dar Es Salaam",
+    "country": "Tanzania",
+    "date": "2025-11-04",
+    "bio": "DevSecOps Engineer | AWS Golden Jacket ",
+    "linkedin": "donald-lyimo-971460a7",
+    "avatar": "/avatars/donaldlyimo.jpg"
+  },
+  {
+    "name": "Steven Selolo",
+    "github": "StevenPss",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "date": "2025-01-30",
+    "bio": "Cloud Engineer | 🐉 Dragon Slayer ⚔️",
+    "linkedin": "stevenselolo",
+    "website": "https://www.stevenselolo.com",
+    "avatar": "/avatars/stevenselolo.png"
+  },
+  {
+    "name": "Artem Stankov",
+    "github": "globart",
+    "certs": [
+      "kubestrong",
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Kyiv",
+    "country": "Ukraine",
+    "date": "2024-12-02",
+    "bio": "DevOps Engineer",
+    "linkedin": "artem-stankov",
+    "avatar": "/avatars/artemstankov.png"
+  },
+  {
+    "name": "Arpad Toth",
+    "github": "arpadt",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Csaszartoltes",
+    "country": "Hungary",
+    "date": "2025-02-13",
+    "bio": "Champion AWS Authorized Instructor | AWS Community Builder | Cloud Consultant | Software engineer",
+    "linkedin": "arpadt",
+    "website": "https://arpadt.com",
+    "avatar": "/avatars/Arpad.jpeg"
+  },
+  {
+    "name": "Vincent Chu Wai Chow",
+    "github": "Raishin",
+    "certs": [
+      "awstronaut", "kubestrong"
+    ],
+    "city": "Port Louis",
+    "country": "Mauritius",
+    "date": "2025-11-13",
+    "bio": "☁️ AWS Awstronaut MU #000 | 🌐 Multi-Cloud Solutions Architect | 🏆 50+ Certifications (AWS/Azure/OCI) | 🚀 Enterprise Migration & AI Specialist | 💰 FinOps & Cost Optimization | ⚡ Terraform Expert | Certs: DP-700, DP-600, AZ-104, AZ-305, AZ-204, SC-900, AZ-900, 1Z0-1124-25, 1Z0-1093-25, 1Z0-1109-25, 1Z0-1110-25, 1Z0-1122-25, 1Z0-1104-24, 1Z0-1127-24, 1Z0-1072-23, 1Z0-997-23, 1Z0-1122-23, 1Z0-1105-23, 1Z0-1085-25, 1Z0-1123-24, 1Z0-1067-24",
+    "linkedin": "vincent-chu-wai-chow",
+    "avatar": "/avatars/Raishin.jpg"
+  },
+  {
+    "name": "Hung Nguyen An",
+    "github": "nguyenanhung",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Haiphong",
+    "country": "Vietnam",
+    "date": "2025-11-16",
+    "bio": "CTO | PMP®/ACP® | Solution Architect | AWS Golden Jacket | Open Source Enthusiast",
+    "twitter": "nguyenanhung",
+    "linkedin": "nguyenanhung",
+    "website": "https://nguyenanhung.com",
+    "avatar": "/avatars/nguyenanhung.png"
+  },
+  {
+    "name": "Ant Hayes",
+    "github": "anthayes",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Headcorn",
+    "country": "United Kingdom",
+    "date": "2024-02-16",
+    "bio": "AWS Principal Consultant | Ex-AWS",
+    "twitter": "anthayes",
+    "linkedin": "anthayes",
+    "website": "https://anthayes.cloud",
+    "avatar": "/avatars/anthayes.jpg"
+  },
+  {
+    "name": "Stanko Petković",
+    "github": "stankopetkovic",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Köln",
+    "country": "Germany",
+    "date": "2025-01-21",
+    "bio": "Solution Architect with specialization in Cloud Solutions",
+    "linkedin": "stankopetkovic",
+    "website": "https://stanko.petkovic.net",
+    "avatar": "/avatars/stankopetkovic.jpg"
+  },
+  {
+    "name": "Kyi Pya (Yasmeen) Soe",
+    "github": "Yasmeensoe",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Los Angeles",
+    "country": "USA",
+    "date": "2025-07-14",
+    "bio": "13× AWS Certified | Computer Science Student at UC Irvine | Exploring Cloud and Specializing in AI/ML",
+    "linkedin": "kyipyasoe",
+    "website": "https://kyipyasoe.com",
+    "avatar": "/avatars/Yasmeensoe.png"
+  },
+  {
+    "name": "Refia Kayaalp Yaşar",
+    "github": "refkylp",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Antalya",
+    "country": "Türkiye",
+    "date": "2025-11-11",
+    "bio": "AWS Golden Jacket | @awstronaut | Cloud Platform Engineer",
+    "linkedin": "refiakayaalp",
+    "avatar": "/avatars/refiakayaalp.png"
+  },
+  {
+    "name": "Bhone Myint Zaw",
+    "github": "chicky007",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Yangon",
+    "country": "Myanmar",
+    "date": "2025-11-18",
+    "bio": "Cloud Engineer",
+    "linkedin": "bhone-myint-zaw",
+    "avatar": "/avatars/BhoneMyintZaw.png"
+  },
+  {
+    "name": "Amey Sarode",
+    "github": "amster94",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Pune",
+    "country": "India",
+    "date": "2025-11-19",
+    "bio": "AWS Certified x12 | Open Source Enthusiast | Full Stack | Ex-Accenture",
+    "linkedin": "amey-sarode-8644668a",
+    "avatar": "/avatars/AmeySarode.jpg"
+  },
+  {
+    "name": "Dariusz Terefenko",
+    "github": "TUDublin-Git",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Kildare",
+    "country": "Ireland",
+    "date": "2024-02-05",
+    "bio": "Senior IT & Implementation Consultant | Cloud Engineer & Support | Lecturer.",
+    "linkedin": "dariuszterefenko",
+    "website": "https://dariusz-terefenko.com/",
+    "avatar": "/avatars/dariuszterefenko.jpeg"
+  },
+  {
+    "name": "Florian Turnwald",
+    "github": "florianturnwald",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Cologne",
+    "country": "Germany",
+    "date": "2025-11-28",
+    "bio": "Cloud Architect | AWS Authorized Instructor - Champion | AWS Golden Jacket | Linux Enthusiast",
+    "linkedin": "florian-turnwald-1080945b",
+    "avatar": "/avatars/florianturnwald.png"
+  },
+  {
+    "name": "Luciano Dolenc",
+    "github": "lucianondolenc",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Helsinki",
+    "country": "Finland",
+    "date": "2025-11-30",
+    "bio": "Data Engineer | Data Architect | 13x AWS Certified | AWS Golden Jacket",
+    "linkedin": "luciano-dolenc",
+    "avatar": "/avatars/LucianoDolenc.png"
+  },
+  {
+    "name": "John Marshall",
+    "github": "heresgitjohnny",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Perth",
+    "country": "Australia",
+    "date": "2025-11-18",
+    "bio": "Cloud Architect | 13x AWS Certified | AWS Golden Jacket",
+    "linkedin": "john-hr-marshall",
+    "avatar": "/avatars/John_Marshall.png"
+  },
+  {
+    "name": "Sambayev Bakhytzhan",
+    "github": "bahabaii",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "date": "2025-12-01",
+    "bio": "DevOps | Solution Architect | 12x AWS Certified | AWS Golden Jacket",
+    "linkedin": "bakhytzhan-sambayev-9967b3a9",
+    "avatar": "/avatars/bakhytzhan.jpeg"
+  },
+  {
+    "name": "Wagner Azevedo",
+    "github": "wagnermazevedo",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Campinas",
+    "country": "Brazil",
+    "date": "2025-12-02",
+    "bio": "AWS Golden Jacket | Cloud Security Manager | 🛡️ CNAPP Paladin ⚔️",
+    "linkedin": "wagnermazevedo",
+    "website": "",
+    "avatar": "/avatars/wagnerazevedo_fix.jpg"
+  },
+  {
+    "name": "Rohit Dalal",
+    "github": "rdalal15",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Mumbai",
+    "country": "India",
+    "date": "2025-12-08",
+    "bio": "Technical Lead Red Hat OpenShift Engineer | Red Hat OpenShift Certified | AWS Golden Jacket ",
+    "linkedin": "rohit-ravirao-dalal",
+    "website": "",
+    "avatar": "/avatars/RohitDalal.jpeg"
+  },
+  {
+    "name": "Henrik Melkonyan",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Los Angeles",
+    "country": "USA",
+    "date": "2025-09-17",
+    "linkedin": "henrikmelkonyan",
+    "website": "",
+    "avatar": "/avatars/Henrik_Melkonyan.jpg"
+  },
+  {
+    "name": "Ramandeep Chandna",
+    "github": "catchmeraman",
+    "certs": [
+      "awstronaut", "CKA", "CKAD"
+    ],
+    "city": "Pune",
+    "country": "India",
+    "date": "2025-12-14",
+    "bio": "AWS Community Builder | System Engineering Manager | 12x AWS Certified | AWS Golden Jacket | CKAD/CKA Certified ",
+    "linkedin": "ramandeepchandna",
+    "website": "https://www.cloudopsinsights.com/",
+    "avatar": "/avatars/Ramandeep.jpeg"
+  },
+  {
+    "name": "Lorenz Storm",
+    "github": "lorenzstorm1",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Munich",
+    "country": "Germany",
+    "date": "2025-05-28",
+    "linkedin": "lorenz-storm",
+    "website": "",
+    "avatar": "/avatars/lorenzstorm.jpg"
+  },
+  {
+    "name": "Adriano Arantes Paterlini",
+    "github": "AdrianoAPaterlini",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "São Paulo",
+    "country": "Brazil",
+    "date": "2025-01-05",
+    "bio": "Staff Engineer @ Itaú | 12x AWS | 16x Microsoft | 5x Google | 2x GitHub | 1x RedHat - Dynatrace - ISC - HashiCorp",
+    "linkedin": "paterlini",
+    "avatar": "/avatars/AdrianoPaterlini.jpg"
+  },
+  {
+    "name": "Pritish Anand",
+    "github": "anandpritish",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "date": "2025-12-24",
+    "bio": "12x AWS Certified | AWS Golden Jacket Achiever | Cloud Engineer | DevOps & SRE Enthusiast | Community Educator",
+    "linkedin": "pritishanand",
+    "avatar": "/avatars/anandpritish.jpg"
+  },
+  {
+    "name": "Mario Lechonczak",
+    "github": "mlechonczak",
+    "certs": [
+      "awstronaut",
+      "kubestronaut",
+	  "golden kubestronaut",
+	  "golden kubestrong"
+    ],
+    "city": "Koszalin",
+    "country": "Poland",
+    "date": "2024-04-13",
+    "bio": "Senior Cloud Network Engineer | AWS Golden Jacket | Golden Kubestronaut",
+    "linkedin": "mariolechonczak",
+    "avatar": "/avatars/mariolechonczak.jpg"
+  },
+  {
+    "name": "Dr. Rahul Gaikwad",
+    "github": "dr-rahulgaikwad",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Pune",
+    "country": "India",
+    "date": "2025-12-30",
+    "bio": "Staff Resident Solutions Architect | Field CTO | Ex-AWS | AI/ML Enthusiast |PhD |  12x AWS | 3x HashiCorp | YouTuber | Author | Speaker | Mentor | Trainer | Researcher | Adjunct Professor",
+    "linkedin": "dr-rahul-gaikwad",
+    "twitter": "Dr_RahulGaikwad",
+    "website": "https://dr-rahulgaikwad.com/",
+	"avatar": "/avatars/DrRahulGaikwad.jpg"
+  },
+  {
+    "name": "Durgesh Nath",
+    "github": "durgesh510",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2026-01-08",
+    "bio": "13x AWS Certified |  AWS",
+    "linkedin": "durgesh-nath",
+    "avatar": "/avatars/Durgesh.jpg"
+  },
+  {
+    "name": "Sonal Sarda",
+    "github": "sonalsarda",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bengaluru",
+    "country": "India",
+    "date": "2026-01-08",
+    "bio": "Champion AWS Authorised Instructor | AI/ML Guide | 12x AWS Certified | AWS Golden Jacket Achiever | YouTuber | Speaker | Mentor | Trainer",
+    "linkedin": "sonal-sarda-584b549",
+	"avatar": "/avatars/SonalSarda.jpg"
+  },
+  {
+    "name": "Mohamed Hossam",
+    "github": "mhossam98",
+    "certs": ["awstronaut"],
+    "city": "Alexandria",
+    "country": "Egypt",
+    "date": "2026-01-11",
+    "bio": "Senior HPC Cloud and Systems Engineer @ Brightskies || AWS Golden Jacket 🧥🥇 || AWS HPC/ML Expert ☁ | 12xAWS Certified® (ANS, SCS, MLS, DOP, SAP, DVA, MLA, DEA, SOA, SAA, AIF, CCP) || RHCSA® || CCNA®",
+    "linkedin": "mohamed-hossam-",
+    "avatar": "/avatars/mhossam98.jpg"
+  },
+  {
+    "name": "Patrick Dodds",
+    "github": "duderock4545",
+    "certs": ["awstronaut"],
+    "city": "Fairfax",
+    "country": "USA",
+    "date": "2026-01-24",
+    "bio": "22 Year Old Contractor | Georgia Tech CS Masters Student",
+    "linkedin": "patrick-dodds-0b715a261",
+    "avatar": "/avatars/patrickdo.jpg"
+  },
+  {
+    "name": "Varun Karthik",
+    "github": "vforvarun",
+      "certs": [
+        "awstronaut"
+      ],
+    "city": "Melbourne",
+    "country": "Australia",
+    "date": "2026-01-18",
+    "bio": "12x AWS Certified | Senior Manager @ Deloitte | Cloud Engineering",
+    "linkedin": "varun-karthik",
+    "avatar": "/avatars/varun-headshot.jpeg"
+ },
+ {
+    "name": "Yasir Yasin",
+    "github": "iyasirr",
+    "certs": ["awstronaut"],
+    "city": "Manama",
+    "country": "Bahrain",
+    "date": "2026-01-12",
+    "bio": "DevSecOps & Software Engineer",
+    "linkedin": "i-yasir",
+    "avatar": "/avatars/yasiryasin.png"
+  },
+  {
+    "name": "Crhistian Cardona",
+    "github": "crhisto",
+    "certs": ["awstronaut"],
+    "city": "Medellin",
+    "country": "Colombia",
+    "date": "2026-01-04",
+    "bio": "AI & ML Engineering Manager @ Loka | 13x AWS Certified 🧥 | GenAI & Cloud Strategy on AWS | Scaling High-Impact Teams & Platforms",
+    "linkedin": "crhistiancardona",
+    "twitter": "crhistocardona",
+    "website": "https://medium.com/@crhisto",
+    "avatar": "/avatars/crhistiancardona.jpeg"
+  },
+  {
+    "name": "Donghee Kim",
+    "github": "chadkim1739",
+    "certs": ["awstronaut"],
+    "city": "Seoul",
+    "country": "South Korea",
+    "date": "2026-02-05",
+    "bio": "AWS SA at ETECH SYSTEM | Founder of DEVS | AWS Ambassador | AWS Golden Jacket (All Certified) | awstronaut",
+    "linkedin": "donghee-kim-478a27297",
+    "avatar": "/avatars/DongheeKim.jpg"
+  },
+  {
+    "name": "Daisuke Watarai",
+    "github": "poalo1201",
+    "certs": [
+	    "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Tokyo",
+    "country": "Japan",
+    "date": "2024-11-15",
+    "bio": "Cloud Engineer | Exploring Cloud, Kubernetes and Specializing in DevOps | 13x AWS Certified | Information Technology Specialist(@Sompo Systems Inc.)",
+    "linkedin": "daisuke-watarai-51846b356",
+    "avatar": "/avatars/daisukewatarai.jpg"
+  },
+  {
+    "name": "Manoj Deemantha Dehigaspage",
+    "github": "manojd90",
+    "certs": ["awstronaut"],
+    "city": "Galle",
+    "country": "Sri Lanka",
+    "date": "2026-02-08",
+    "bio": "Senior Lead - Devops | BEng |13 x AWS |7 x RedHat |2 x GCP |2 Azure |CKA |CCNA |ITIL®",
+    "linkedin": "manojdeemantha",
+    "avatar": "/avatars/manojd.jpg"
+  },
+  {
+	  "name": "Rohini Unnikrishnan Korappath",
+	  "github": "rohini-aws",
+	  "certs": ["awstronaut"],
+	  "city": "Waterloo",
+	  "country": "Canada",
+	  "date": "2026-02-14",
+	  "bio": "AWS | Azure | GCP | DevOps | Terraform| Kubernetes",
+	  "linkedin": "rohini-unnikrishnan-korappath",
+	  "avatar": "/avatars/rohinikorappath.jpg"
+  },
+  {
+    "name": "Kelvin Njeru",
+    "github": "kelvoBraavos",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Nairobi",
+    "country": "Kenya",
+    "date": "2025-06-25",
+    "bio": "Cloud & DevOps Engineer | Amazonian | AWS Golden Jacket | Solutions Architect | Networks Engineer",
+    "linkedin": "kelvin-njeru-461b41161",
+    "avatar": "/avatars/kelvin-njeru.png"
+  },
+  {
+    "name": "Michael Guida",
+    "github": "MGAU44",
+      "certs": [
+        "awstronaut"
+      ],
+    "city": "Melbourne",
+    "country": "Australia",
+    "date": "2025-01-23",
+    "bio": "13x AWS Certified | Engineering Lead at Deloitte | Cloud Engineering",
+    "linkedin": "michael-guida-304b1396",
+    "avatar": "/avatars/michaelg.jpg"
+  },
+  {
+    "name": "Gonzalo Muñoz",
+    "github": "gonzaloan",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Valparaiso",
+    "country": "Chile",
+    "date": "2026-02-20",
+    "bio": "Team Lead / Cloud Engineer",
+    "linkedin": "mmgonzalo",
+    "website": "https://gonzalo-munoz.com",
+    "avatar": "/avatars/gonzalomunoz.png"
+  },
+  {
+    "name": "Ruben Rodriguez",
+    "github": "Ruben920213",
+    "certs": ["awstronaut"],
+    "city": "Miami",
+    "country": "USA",
+    "date": "2025-11-15",
+    "bio": "Solutions Architect | 14x AWS Certified AWS | Golden Jacket",
+    "linkedin": "ruben-rodriguez-53369aa5",
+    "website": "https://www.linkedin.com/in/ruben-rodriguez-53369aa5",
+    "avatar": "/avatars/rubenrodriguez.jpeg"
+  },
+  {
+    "name": "YeongHun Choi",
+    "github": "younghunei",
+    "certs": ["awstronaut"],
+    "city": "Seoul",
+    "country": "South Korea",
+    "date": "2026-03-14",
+    "bio": "Cloud Support Engineer | AI Engineering with Amazon Bedrock & AgentCore | AWS Infrastructure & Automation Specialist | AWS Community Builder (AI Engineering) | AWS All-Star (13× AWS Certified) | Building intelligent systems that make cloud operations smarter",
+    "linkedin": "yeonghun-185815337",
+    "avatar": "/avatars/YeongHunChoi.jpg"
+  },
+  {
+    "name": "Albert Suwandhi",
+    "github": "albertsuwandhi",
+    "certs": ["awstronaut"],
+    "city": "Medan",
+    "country": "Indonesia",
+    "date": "2026-03-16",
+    "bio": "Cloud Engineer | AWS Community Hero | IT Lecturer",
+    "linkedin": "albertsuwandhi",
+    "avatar": "/avatars/albertsuwandhi.png"
+  },
+  {
+    "name": "Ricardo Gulias",
+    "github": "ricardogulias",
+    "certs": ["awstronaut"],
+    "city": "São Paulo",
+    "country": "Brazil",
+    "date": "2026-03-26",
+    "bio": "Cloud Engineer | AWS Golden Jacket | 12x AWS Certified",
+    "linkedin": "gulias",
+    "avatar": "/avatars/ricardogulias.jpg"
+  },
+  {
+	"name": "Rishav Chakraborty",
+	"github": "Rishav1212",
+	"certs": ["awstronaut"],
+	"city": "Kolkata",
+	"country": "India",
+	"date": "2026-03-22",
+	"bio": "Sr. DevOps Engineer @ Wipro FullStride Cloud | AWSTRONAUT | Multi-Cloud Architect | AI/ML & Automation Specialist",
+	"linkedin": "rishavchakraborty02",
+	"avatar": "/avatars/RishavChakraborty.png"
+  },
+  {
+    "name": "Christina Chen",
+  	"github": "cloudchristina",
+  	"certs": ["awstronaut"],
+  	"city": "Melbourne",
+ 	"country": "Australia",
+ 	"date": "2026-04-03",
+  	"linkedin": "christina-cloud",
+  	"website": "https://ccbuilds.vercel.app/",
+  	"avatar": "/avatars/christina_chen.jpeg"
+  },
+  {
+    "name": "Erick Mancz",
+    "github": "erickmancz",
+    "certs": ["awstronaut"],
+    "city": "São Paulo",
+    "country": "Brazil",
+    "date": "2026-02-14",
+    "bio": "AWS Golden Jacket | Author on Medium @erickmancz | Network and Security Specialist | 13x AWS Certified | The one who never gave up",
+    "linkedin": "erick-mancz",
+    "website": "https://medium.com/@erickmancz",
+    "avatar": "/avatars/erickmancz.jpg"
+  },
+  {
+    "name": "Ankit Saxena",
+    "github": "ankitdeepsaxena",
+    "certs": ["awstronaut"],
+    "city": "Mexico City",
+    "country": "Mexico",
+    "date": "2025-03-25",
+    "bio": "AWS Golden Jacket | Cloud Architect | Driving outcomes through deep technical expertise, leading teams, and simplifying complex architectures",
+    "linkedin": "ankit-saxena-28557366",
+    "website": "https://medium.com/@ankit-saxena",
+    "avatar": "/avatars/ankitsaxena.jpg"
+  },
+  {
+    "name": "Carlos Vieira",
+    "github": "grelac-dev",
+    "certs": ["awstronaut"],
+    "city": "São Paulo",
+    "country": "Brazil",
+    "date": "2025-08-30",
+    "bio": "Solutions Architect | AWS GoldenJacket | 12x AWS Certified",
+    "linkedin": "carlosvieira-ti",
+    "avatar": "/avatars/grelac-dev.jpg"
+  },
+  {
+	  "name": "Mohsin Khan",
+	  "github": "mohsin-akhan",
+  	"certs": ["awstronaut"],
+  	"city": "Manchester",
+  	"country": "United Kingdom",
+ 	  "date": "2024-10-07",
+ 	  "bio": "AWS Solutions Architect",
+  	"linkedin": "mohsinkhann",
+  	"website": "https://mohsinkhan.me/",
+	  "avatar": "/avatars/mohsinkhan.png"
+  },
+  {
+    "name": "Mayank Sharma",
+    "github": "mayank0202",
+    "certs": ["awstronaut"],
+    "city": "Delhi",
+    "country": "India",
+    "date": "2026-04-13",
+    "bio": "AWS Golden Jacket | Devops Consultant | Driving outcomes through deep technical expertise, leading teams, and simplifying complex architectures",
+    "linkedin": "mayank-sharma-a1a802171",
+    "website": "https://medium.com/@mayank2299",
+    "avatar": "/avatars/mayank-photo.jpg"
+  },
+  {
+    "name": "Shamnad Shaji",
+    "github": "shamnadps",
+    "certs": [
+      "awstronaut"
+    ],
+    "bio": "Senior Software Engineer | 12 x AWS Certified🧥 | 12 x Google Certified | AWS Community Builder | 5x Microsoft Certified |  KCNA | JLPT N5",
+    "city": "Helsinki",
+    "country": "Finland",
+    "date": "2024-10-24",
+    "linkedin": "shamnadshaji",
+    "website": "",
+    "avatar": "/avatars/shamnad.png"
+  },
+  {
+  "name": "Patrick Hannah",
+  "github": "patrickhannah",
+  "certs": ["awstronaut"],
+  "city": "Atlanta",
+  "country": "USA",
+  "date": "2025-01-01",
+  "bio": "Of all the things I've lost, I miss my mind the most",
+  "twitter": "pjhannah1",
+  "linkedin": "patrickjhannah",
+  "website": "https://blog.ronin48.io",
+  "avatar": "/avatars/patrickhannah.jpg"
+  },
+  {
+    "name": "Sauveer Ketan",
+    "github": "sauveerk",
+    "certs": ["awstronaut"],
+    "city": "Delhi",
+    "country": "India",
+    "date": "2026-01-01",
+    "bio": "AWS Golden Jacket | I help organizations adopt and excel in cloud",
+    "linkedin": "sauveer-ketan",
+    "website": "https://medium.com/@sauveer.ketan",
+    "avatar": "/avatars/sauveerk-photo.jpg"
+  },
+  {
+  "name": "Michael Wienczkowski",
+  "github": "Michael-Henry-W",
+  "certs": ["awstronaut"],
+  "city": "Erie",
+  "country": "USA",
+  "date": "2026-05-04",
+  "bio": "Sr. Security Engineer | AWS Golden Jacket | Do something amazing",
+  "linkedin": "michaelwski",
+  "avatar": "/avatars/Michael-Henry-W.png"
+  },
+  {
+    "name": "Apul Gupta",
+    "github": "cloudcrafts-dev",
+    "certs": ["awstronaut"],
+    "city": "Indianapolis",
+    "country": "USA",
+    "date": "2025-05-01",
+    "bio": "AWS Golden Jacket | Serverless, Microservices, API Design | Modernization & Migration | Node.js, React | Cost Optimization & Security",
+    "linkedin": "apulgupta",
+    "website": "https://www.linkedin.com/in/apulgupta/",
+    "avatar": "/avatars/ApulGupta.jpg"
+  },
+  {
+    "name": "Avinash Reddy Thipparthi",
+    "github": "avizway1",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Hyderabad",
+    "country": "India",
+    "date": "2026-02-20",
+    "bio": "DevSecOps Engineer | Aviz Academy | Cloud and Infra Specialist | Youtube - Aviz Academy ",
+    "linkedin": "avizway",
+	"avatar": "/avatars/avinash.png"
+  },
+  {
+    "name": "Rashendra Gunawardena",
+    "github": "rashendra",
+    "certs": [
+      "awstronaut",
+      "kubestrong"
+    ],
+    "city": "Melbourne",
+    "country": "Australia",
+    "date": "2026-02-21",
+    "bio": "Principal Engineer @NEF National Australia Bank| AWS SME |13 xAWS | 1 x GCP | 1 Oracle |3 Sun | 1 x Terraform| 1x HC Vault | 1 x C. Apache Kafka | 1XAkamai | CKA | CKAD |CKS|KCNA| KCSA | Harness | PBF GFIN | Kubestronaut",
+    "twitter": "Rashen53289482",
+    "linkedin": "rashendrag",
+    "website": "",
+    "avatar": "/avatars/rashendra.png"
+  },
+  {
+    "name": "Bojin Zhang",
+    "github": "mike830130",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Auckland",
+    "country": "New Zealand",
+    "date": "2026-04-30",
+    "bio": "13x AWS Certified | Senior Software Engineer | Cloud & AI",
+    "linkedin": "bojin-zhang-20490142",
+    "website": "",
+    "avatar": "/avatars/Bojin-Zhang.jpg"
+  },
+  {
+    "name": "Viktor Krasheninnikov",
+    "github": "krsh-off",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Jersey City",
+    "country": "USA",
+    "date": "2026-04-01",
+    "bio": "Cloud Architect | AWS Solution Lead | AWS Golden Jacket | 12x AWS Certified",
+    "linkedin": "viktor-krasheninnikov",
+    "website": "",
+    "avatar": "/avatars/viktorkrasheninnikov.jpg"
+  },
+  {
+    "name": "Luca D'Addeo",
+    "github": "LucaDAddeo",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Novara",
+    "country": "Italy",
+    "date": "2026-05-19",
+    "bio": "AWS AI & Cloud Transformation Advisor for SMEs & ISVs | Champion AWS Authorized Instructor | 16X AWS Certified",
+    "linkedin": "lucadaddeo",
+    "website": "https://www.thewebguru.it",
+    "avatar": "/avatars/LucaDAddeo.jpg"
+  },
+  {
+    "name": "John White",
+    "github": "jwhite7891-debug",
+    "certs": ["awstronaut"],
+    "city": "Beverly Hills",
+    "country": "USA",
+    "date": "2026-05-25",
+    "bio": "Multi-Cloud Global Delivery Leader | 🛡️World’s Most Salesforce Certified & Accredited Professional | AWS Golden Jacket | Ecosystem Authority & Visionary | 100+ E2E Programs | AI Strategy→Execution",
+    "linkedin": "johnjwhite1",
+    "website": "https://johnwhite.info"
+  },
+ {
+    "name": "Mario Rodriguez",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Gran Canaria",
+	"bio": "Cloud Solutions Architect @ Indra Group | 12x AWS Certified | Fully GCP Certified |  49x Azure & Microsoft Certified | 19x OCI Certified |  Fully GitHub Certified | MCT | Technical Reviewer",
+    "country": "Spain",
+    "date": "2026-05-31",
+    "linkedin": "mariorodriguezhernandez",
+    "avatar": "/avatars/mariolearnops.jpg"
+  },
+  {
+    "name": "Nicolas Pierson",
+    "github": "nclsprsn",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Paris",
+    "country": "France",
+    "bio": "Solution Architect | AWS Golden Jacket | 12x AWS Certified",
+    "date": "2026-03-18",
+    "linkedin": "nicolas-pierson",
+    "avatar": "/avatars/nclsprsn.jpg"
+  },
+  {
+    "name": "Alex Flores",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "La Paz",
+    "country": "Bolivia",
+    "date": "2025-06-20",
+    "linkedin": "alex-flores-1599a4136",
+    "avatar": "/avatars/AlexFlores.png",
+    "github": "DevAlex001",
+    "bio": "AWS Community Builder - AI | DevOps/Cloud | 13x AWS | :: Let's connect on LinkedIn!"
+  },
+  {
+    "name": "Albert Zhu",
+    "github": "Albertzue",
+    "certs": [
+      "golden kubestrong",
+      "golden kubestronaut",
+      "awstronaut"
+    ],
+    "city": "Shanghai",
+    "country": "China",
+    "date": "2026-06-22",
+    "linkedin": "albertzhu88",
+    "avatar": "/avatars/albertzhu.png"
+  },
+  {
+	"name": "Omshree Butani",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Bengaluru",
+	"bio": "AWS Golden Jacket Holder | 12x AWS Certified | AWS Community Builder | FinOps Professional | Women Techmakers Ambassador | Speaker | Blogger | Tech influencer",
+    "country": "India",
+    "date": "2026-05-21",
+    "linkedin": "omshree-butani",
+    "avatar": "/avatars/omshreebutani.jpg"
+  },
+  {
+    "name": "Priyanshi Gangwar",
+  	"github": "priyanshigangwar",
+    "certs": [
+    "awstronaut"
+      ],
+    "city": "Kichha",
+    "country": "India",
+    "date": "2026-03-01",
+    "bio": "India's Youngest AWS Golden Jacket Holder | GenAI Engineer | 13x AWS Certified | 6x Azure Certified | 2x GCP Certified | Agentic AI on AWS | DevOps & IaC | Kubestronaut | Multi-Cloud Architect",
+    "linkedin": "priyanshigangwar",
+    "avatar": "/avatars/priyanshi.jpg"
+  },
+  {
+    "name": "Jatin Goel",
+    "github": "Learner1292",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Greater Noida",
+    "country": "India",
+    "date": "2026-02-02",
+    "bio": "Cloud & AI | AWS Golden Jacket | M.Tech @IITPatna | 14* AWS Certifications | Cloud Architect | DevOps Engineer | Data Analyst",
+    "avatar": "/avatars/JatinGoel.png",
+	  "website": "https://www.eradigicloud.co.in",
+    "linkedin": "jatingoel12"
+  },
+  {
+    "name": "Piyush Jalan",
+    "github": "piyushjalan02",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Jaipur",
+    "country": "India",
+    "date": "2026-06-26",
+    "bio": "Cloud & AI Leader | AWS Ambassador | AWS Golden Jacket Holder | AWS Community Builder | Empowering Businesses & Driving Innovation at Intuitive.ai",
+    "twitter": "PiyushJalan93",
+    "linkedin": "piyush-jalan",
+    "website": "https://piyushj02.medium.com/",
+    "avatar": "/avatars/PiyushJalan.jpg"
+  },
+  {
+    "name": "Nana Yamaguchi",
+    "github": "yghc",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Tokyo",
+    "country": "Japan",
+    "date": "2026-07-05",
+    "linkedin": "nana-yamaguchi-611554327",
+    "avatar": "/avatars/nanayamaguchi.png"
+  },
+  {
+    "name": "Pauline Namwakira",
+    "github": "kira-PJ",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Nairobi",
+    "country": "Kenya",
+    "date": "2026-06-01",
+    "bio": "AWS Champion Authorized Instructor | Founder @Sentibay Consulting | AWS Community Builder",
+    "linkedin": "paulinenamwakira",
+    "website": "https://sentibay.com",
+    "avatar": "/avatars/kira-PJ.png"
+  },
+  {
+    "name": "Sauhard Dobhal",
+    "github": "sauharddobhal",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Barkot (Uttarakhand)",
+    "country": "India",
+    "date": "2026-06-13",
+	"website": "https://sauhard.in",
+	"bio": "Solution Architect | AWS (12x Certified) | Microsoft (3x Certified) | Cloud & AI Architect",
+    "linkedin": "sauharddobhal",
+    "avatar": "/avatars/sauharddobhal.png"
+  },
+  {
+    "name": "Thant Zin Phyo",
+	"certs": ["awstronaut"],
+	"city": "Kiel",
+	"country": "Germany",
+	"date": "2026-07-08",
+	"bio": "awstronaut | AWS Community Builder | Microsoft MVP",
+	"linkedin": "thant-zin-phyo",
+	"avatar": "/avatars/thantzinphyo.jpg"
+  },
+  {
+    "name": "Frederick Foong",
+    "github": "frederi-co",
+    "certs": [
+      "awstronaut",
+      "golden kubestrong"
+    ],
+    "city": "Singapore",
+    "country": "Singapore",
+    "date": "2026-07-27",
+	  "bio": "Golden Kubestronaut | AWS (12x Certified) | Red Hat Certified Architect | Platform Operations",
+    "linkedin": "frederick-foong-b76521",
+    "avatar": "/avatars/frederickfoong.jpg"
+  },
+  {
+    "name": "Emmanuel Mendoza Sosa",
+    "github": "emmanuelsosa",
+    "certs": [
+      "golden kubestrong",
+      "awstronaut",
+      "golden kubestronaut"
+    ],
+    "city": "Saltillo",
+    "country": "Mexico",
+    "date": "2026-08-14",
+    "bio": "Golden Kubestronaut | AWS (13x Certified) | Platform and DevOps engineer",
+    "linkedin": "emmanuel-mendoza-sosa-6a05a262",
+    "avatar": "/avatars/emmanuelsosa.png"
+  },
+  {    "name": "Felipe Rodrigues de Oliveira",
+    "github": "felipeoliveira-fro",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Curitiba",
+    "country": "Brazil",
+    "date": "2026-07-13",
+    "bio": "Tech Lead na DATI | 12x AWS Certified | AWS Black Belt",
+    "linkedin": "felipeoliveira-fro",
+    "avatar": "/avatars/felipeoliveira-fro.jpg"
+  },
+  {
+    "name": "Wai Aung Chit",
+    "github": "WaiAungChit",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Yangon",
+    "country": "Myanmar",
+    "date": "2026-08-27",
+    "bio": "Senior Cloud Engineer @NEX4 | 12x AWS Certified",
+    "linkedin": "wai-aung-chit",
+    "avatar": "/avatars/WaiAungChit.jpg"
+  },
+  {
+    "name": "Ganesh Pawar",
+    "github": "frnd4gan",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Helsingborg",
+    "country": "Sweden",
+    "date": "2026-09-19",
+    "bio": "Senior Cloud Engineer | 12x AWS Certified",
+    "linkedin": "frnd4gan",
+    "avatar": "/avatars/ganeshpawar.jpg"
+  },
+  {
+    "name": "Máximo Lorenzo y Losada",
+    "github": "maxilylm",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Montevideo",
+    "country": "Uruguay",
+    "date": "2026-09-11",
+    "bio": "Data Scientist & AI Engineer @Blend360 | 13x AWS Certified",
+    "linkedin": "maximo-lorenzo-y-losada-12164623b",
+    "avatar": "/avatars/maxilylm.jpg"
+  },
+  {
+  	"name": "Umesh Kumar Sharma",
+    "github": "21H2",
+    "certs": ["awstronaut"],
+    "city": "Noida",
+    "country": "India",
+    "date": "2026-08-30",
+    "bio": "Worlds youngest AWS Golden jacket | 12x AWS Certified🧥 | 5x Azure Certified & 2x SAP",
+    "linkedin": "uniqueumesh",
+    "website": "https://umesh.lol",
+    "avatar": "/avatars/umeshkumarsharma.png"
+  },
+  {
+    "name": "Talib Khan",
+    "github": "talibkhan172001",
+    "certs": ["awstronaut"],
+    "city": "Bareilly",
+    "country": "India",
+    "date": "2026-07-20",
+    "bio": "Champion - AWS Authorized Instructor | MCT | Cloud Specialist | 12x AWS Certified | 2x Azure Certified | GCP Certified",
+    "linkedin": "talib-khan-3a1a61186",
+    "avatar": "/avatars/talibkhan.png"
+  },
+  {
+  	"name": "Cristian Julian Ramiro",
+    "github": "CristianJuli",
+    "certs": ["awstronaut"],
+    "city": "Zaragoza",
+    "country": "Spain",
+    "date": "2026-08-11",
+    "bio": "Expert architect @NttData | AWS Community builder",
+    "linkedin": "cjulianramiro",
+    "avatar": "/avatars/CristianJulian.jpg"
+  },
+  {
+    "name": "Volodymyr Shkrupskyi",
+    "github": "volodymyrvs",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Krakow",
+    "country": "Poland",
+    "date": "2026-09-19",
+    "bio": "32x MS certified; 12/12 AWS; 14/14 GCP; 17x OCI; CCNA; 1000+ Credly badges",
+    "linkedin": "volodimir-shkrupskiy",
+	"website": "https://www.linkedin.com/in/volodimir-shkrupskiy/",
+    "avatar": "/avatars/VolodymyrShkrupskyi.jpeg"
+  },
+  {
+    "name": "Hastimal Jangid",
+    "certs": ["awstronaut"],
+    "city": "Houston",
+    "country": "USA",
+    "date": "2025-09-09",
+	  "bio": "Founder @RankRabbit.ai | Multi-Cloud | Tech Speaker | Community Reach",
+    "linkedin": "hastimaljangid",
+    "avatar": "/avatars/HastimalJangid.jpg"
+  },
+  {
+    "name": "Ganesh Nataraj",
+    "github": "GaneshNadaraj",
+    "certs": ["awstronaut"],
+    "city": "Rocky Hill",
+    "country": "USA",
+    "date": "2026-10-31",
+    "bio": "Lead Developer @ Thoughtworks | 13x AWS Certified",
+    "linkedin": "ganesh-nataraj-0196449a",
+    "avatar": "/avatars/ganeshnataraj.png"
+  },
+  {
+    "name": "Damian Pudlo",
+    "github": "damianpudlo",
+    "certs": ["awstronaut"],
+    "city": "London",
+    "country": "United Kingdom",
+    "date": "2026-10-17",
+    "bio": "Software Engineer | 12x AWS",
+    "linkedin": "damian-pudlo-ab019053",
+    "avatar": "/avatars/DamianPudlo.jpeg"
+  },
+  {
+	"name": "Guillermo Urdaneta",
+	"github": "gurdanet",
+	"certs": ["awstronaut"],
+	"city": "Mckinney",
+	"country": "USA",
+	"date": "2026-11-11",
+	"bio": "AWS Golden Jacket",
+	"linkedin": "gurdanet",
+	"avatar": "/avatars/GuillermoUrdaneta.png"
+  },
+  {
+	"name": "Toshal Khawale",
+	"certs": ["awstronaut"],
+	"city": "Pune",
+	"country": "India",
+	"date": "2026-11-29",
+	"bio": "awstronaut | AWS Hero | Managing Director @ PwC ",
+	"linkedin": "toshal-khawale",
+	"avatar": "/avatars/toshal-khawale.png"
+  },
+  {
+    "name": "Ramesh Nori",
+    "github": "cloudbuckle-community",
+    "certs": ["awstronaut"],
+    "city": "Los Angeles",
+    "country": "USA",
+    "date": "2026-11-09",
+    "bio": "Executive Leadership | Enterprise Architect |  Angel Investor | Occasional Entrepreneur | 16x AWS Certified Professional Level SME | AWS Certified Golden Jacket | Agentic & Generative AI/ML Strategist | Thinker-doer",
+    "twitter": "cloudbuckle",
+    "linkedin": "rameshnori",
+    "website": "https://cloudbuckle.com",
+    "avatar": "/avatars/rameshnori.png"
+  },
+  {
+    "name": "Muhammad Awais Zahid",
+    "certs": ["awstronaut"],
+    "city": "Faisalabad",
+    "country": "Pakistan",
+    "date": "2026-11-30",
+    "bio": "DevOps Engineer | Cloud Architect | Cloud Native | Cloud Security | System Design | AI Infrastructure | Kubestronaut | AWS Authorized Instructor (AAI) | AWS Golden Jacket Holder | AWS(12x) · Azure(3x) · GCP(2x) ",
+    "linkedin": "awais684",
+    "avatar": "/avatars/awais684.jpeg"
+  },
+  {
+    "name": "Vishal Periyasamy Rajendran",
+    "github": "vishalrv1904",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Chennai",
+    "country": "India",
+    "date": "2026-09-20",
+    "bio": "AWS Golden Jacket Holder | AWS Community Builder",
+    "linkedin": "vishal-periyasamy",
+    "avatar": "/avatars/VishalPeriyasamyRajendran.jpeg"
+  },
+  {
+    "name": "Senapathi Thirumurugan",
+    "github": "",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Erode",
+    "country": "India",
+    "date": "2026-09-20",
+    "bio": "AWS Golden Jacket Holder",
+    "linkedin": "senapathi-t",
+    "avatar": "/avatars/SenapathiThirumurugan.jpeg"
+  },
+  {
+    "name": "Vignesh N",
+    "github": "ajnaikka",
+    "certs": ["awstronaut"],
+    "city": "Coimbatore",
+    "country": "India",
+    "date": "2026-09-03",
+    "bio": "Infra to agents to inference. I build cloud systems at scale and ship AI on AWS. awstronaut, 12/12. Coimbatore.",
+    "twitter": "ajnaikkaV",
+    "linkedin": "vignesh2707",
+    "avatar": "/avatars/ajnaikka.jpg"
+  },
+  {
+    "name": "Valentine Ahiwe",
+    "github": "vahiwe",
+    "certs": [
+      "awstronaut",
+      "kubestronaut"
+    ],
+    "city": "Port Harcourt",
+    "country": "Nigeria",
+    "date": "2025-01-04",
+    "bio": "DevOps engineer, 7+ years running production on AWS | awstronaut, 15 AWS certifications | kubestronaut | AWS Certified Subject Matter Expert",
+    "linkedin": "vahiwe",
+    "avatar": "/avatars/vahiwe.jpg"
+  },
+  { 
+    "name": "Gurumohan Mudragiri",
+    "github": "gurumohan1986",
+    "certs": [
+      "awstronaut"
+    ],
+    "city": "Glasgow",
+    "country": "United Kingdom",
+    "date": "2026-11-01",
+    "bio": "AWS Golden Jacket Recipient | AWS Solutions Architect | Enterprise Cloud Architecture | Cloud Transformation & Engineering Leadership | DevOps | FinOps | 14x AWS Certified",
+    "linkedin": "gurumohanmudragiri",
+    "avatar": "/avatars/GurumohanMudragiri.jpg"
+  },
+  {
+    "name": "Surjeet Singh Sachdeva",
+    "github": "surjeetsachdeva",
+    "certs": ["awstronaut"],
+    "city": "Berlin",
+    "country": "Germany",
+    "date": "2025-01-20",
+    "bio": "Director, AI & Data @ EY Consulting | 16x AWS Certified | AWS Golden Jacket | Databricks Champion | Helping enterprises modernize with Data, AI & Cloud | Public Speaker | Blogger | Runner",
+    "linkedin": "surjeetsachdeva",
+    "avatar": "/avatars/surjeetsachdeva.jpg"
   }
 ]
